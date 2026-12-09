@@ -6,6 +6,7 @@ run/
 
 # Soft-dependency jars are third-party binaries and must not be redistributed here
 libs/*.jar
+libs/**/*.jar
 
 # IDE
 .idea/

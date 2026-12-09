@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.3.0 — Minecraft 26.3
+
+Same feature set for the 26.3 game line. No behaviour change and nothing to migrate: the existing
+`config/playerblocker/blocklist.json` is read as-is.
+
+### Compatibility
+
+- Targets Minecraft 26.3 with Fabric Loader 0.20.1+ and Fabric API 0.169.0+26.3.
+- All fourteen hooks were re-checked against the 26.3 client before the build: the chat funnel,
+  the suggestion trimmer, the hitbox renderer, the render dispatcher, the listed/online player
+  collections, sound, particles, the sidebar predicate, plus the Xaero (26.6.3), Jade (26.3.5)
+  and Simple Voice Chat (2.6.27) integration points. Every signature is unchanged, so the source
+  is byte-identical to 0.2.3.
+- `0.2.3` remains published for 26.2. The two jars are not interchangeable: each carries a
+  `minecraft ~26.x` guard.
+
 ## 0.2.3
 
 ### Added
