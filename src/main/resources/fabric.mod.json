@@ -28,7 +28,7 @@
     "playerblocker.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=${loader_version}",
+    "fabricloader": ">=${loader_min}",
     "minecraft": "~${minecraft_version}",
     "java": ">=25",
     "fabric-api": "*"

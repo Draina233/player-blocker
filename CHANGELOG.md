@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.3.1
+
+### Fixed
+
+- **The Fabric Loader requirement was far stricter than it needed to be.** `0.3.0` declared
+  `fabricloader >=0.20.1` — simply the version it happened to be compiled against — so it refused
+  to load on older launchers while using nothing newer than `getConfigDir`, `getGameDir` and
+  `isModLoaded`. It now declares `>=0.17.0`.
+- `0.17.0` is the genuine floor, not a guess: it is the first loader that ships a Mixin
+  understanding the `JAVA_25` compatibility level this mod's mixin config declares. Loader 0.16.x
+  bundles sponge-mixin 0.15.0, which stops at `JAVA_22`, and the game itself cannot start on 26.3
+  there anyway.
+- The build still compiles against loader 0.20.1. Only the declared minimum moved, and
+  `gradle.properties` now keeps `loader_min` as a separate value so the two cannot drift back
+  into one.
+
+Replace `0.3.0` with this build; nothing else changed.
+
 ## 0.3.0 — Minecraft 26.3
 
 Same feature set for the 26.3 game line. No behaviour change and nothing to migrate: the existing

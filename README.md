@@ -39,14 +39,18 @@ text rather than on a UUID. Turn them on only if you want that extra coverage, a
 
 | | |
 |---|---|
-| Minecraft | 26.2 → use `0.2.3` · 26.3 → use `0.3.0` |
-| Loader | Fabric 0.19.3+ (26.2) · 0.20.1+ (26.3) |
+| Minecraft | 26.2 → use `0.2.3` · 26.3 → use `0.3.1` |
+| Loader | Fabric 0.19.3+ for `0.2.3` · **0.17.0+** for `0.3.1` |
 | Dependency | Fabric API |
 | Java | 25 |
 
 Both game versions are published side by side as separate jars, because each declares
 `minecraft ~26.x` and will refuse to load on the other. Pick the file that matches your client;
 the feature set is identical.
+
+The 26.3 jar asks for a much older loader than the one it is built against. Anything from
+0.17.0 up works, including the 0.19.x launchers most 26.x instances ship with. Below 0.17.0 the
+bundled Mixin predates Java 25 and cannot even load the game.
 
 Optional soft integrations, picked up automatically when installed: **Mod Menu** (config entry),
 **Xaero's Minimap**, **Jade**, **Simple Voice Chat**. None of them are required — their mixins are
@@ -57,7 +61,7 @@ skipped when the mod is absent.
 1. Install Fabric Loader for Minecraft 26.2 or 26.3.
 2. Drop [Fabric API](https://modrinth.com/mod/fabric-api) into `mods/`.
 3. Drop the jar matching your game version into `mods/`: `playerblocker-0.2.3.jar` for 26.2,
-   `playerblocker-0.3.0.jar` for 26.3.
+   `playerblocker-0.3.1.jar` for 26.3.
 4. Start the game. Optionally install [Mod Menu](https://modrinth.com/mod/modmenu) to reach the
    config screen from the mod list.
 
@@ -123,7 +127,7 @@ case-insensitive, so `Alex` never matches `Alex2` or `Alexander`.
 
 ## Compatibility
 
-Built against **26.2** (`0.2.3`) and **26.3** (`0.3.0`). 26.x ships unobfuscated — no mappings,
+Built against **26.2** (`0.2.3`) and **26.3** (`0.3.1`). 26.x ships unobfuscated — no mappings,
 no refmap, and the 26.3 build needed no source changes: every hook target, overload and descriptor
 was re-checked against the 26.3 client before release, and all fourteen still match.
 
