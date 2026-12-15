@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.3.2 — new icon
+
+### Changed
+
+- **New icon.** The red prohibition sign is replaced by artwork of a player dissolving out of the
+  world under a glowing block-out symbol. Same file, same 512×512 PNG — no code or behaviour
+  change, so nothing to migrate.
+
+`0.2.4` carries the same artwork on the 26.2 line.
+
+## 0.2.4 — new icon for Minecraft 26.2
+
+### Changed
+
+- Same new icon as `0.3.2`, rebuilt for 26.2. No code change.
+- The Fabric Loader requirement is lowered from `0.19.3` to `0.17.0`, matching `0.3.1` / `0.3.2`:
+  the mode only uses `getConfigDir`, `getGameDir` and `isModLoaded`, and 0.17.0 is the first
+  loader whose bundled Mixin understands the `JAVA_25` compatibility level this mod declares.
+
 ## 0.3.1
 
 ### Fixed
