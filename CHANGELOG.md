@@ -16,7 +16,7 @@
 
 - Same new icon as `0.3.2`, rebuilt for 26.2. No code change.
 - The Fabric Loader requirement is lowered from `0.19.3` to `0.17.0`, matching `0.3.1` / `0.3.2`:
-  the mode only uses `getConfigDir`, `getGameDir` and `isModLoaded`, and 0.17.0 is the first
+  the mod only uses `getConfigDir`, `getGameDir` and `isModLoaded`, and 0.17.0 is the first
   loader whose bundled Mixin understands the `JAVA_25` compatibility level this mod declares.
 
 ## 0.3.1
